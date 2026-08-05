@@ -1,8 +1,8 @@
-# Web Development Final Project - *Name of App Here*
+# Web Development Final Project - The Reel Board
 
 Submitted by: Allan Soria 
 
-This web app: Its movie discussion board to say what you think of a movie. People can 
+This web app: Its a movie discussion board to say what you think of a movie. 
 
 Time spent: 10 hours spent in total
 
