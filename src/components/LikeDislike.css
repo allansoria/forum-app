@@ -1,0 +1,92 @@
+.like-dislike {
+  display: flex;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.like-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  width: 76px;
+  height: 60px;
+  flex-shrink: 0;
+  border-radius: 4px;
+  border: 3px solid var(--color-ink);
+  background: #fffdf8;
+  cursor: pointer;
+  transition: transform 0.15s ease, background 0.15s ease, color 0.15s ease;
+}
+
+.like-btn-like {
+  transform: rotate(-3deg);
+}
+
+.like-btn-dislike {
+  transform: rotate(3deg);
+}
+
+.like-btn-mark {
+  font-family: var(--font-mono);
+  font-size: 0.58rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  color: var(--color-ink-soft);
+  transition: color 0.15s ease;
+}
+
+.like-btn-count {
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  color: var(--color-ink);
+}
+
+.like-btn:hover {
+  transform: rotate(0deg) scale(1.04);
+}
+
+.like-btn-like.is-stamping {
+  transform: rotate(0deg) scale(0.88);
+  border-color: #3d7a45;
+  color: #3d7a45;
+  background: #f2f9f2;
+}
+
+.like-btn-like.is-stamping .like-btn-mark {
+  color: #3d7a45;
+}
+
+.like-btn-like.is-stamping .like-btn-count {
+  color: #2e5c34;
+}
+
+.like-btn-dislike.is-stamping {
+  transform: rotate(0deg) scale(0.88);
+  border-color: var(--color-stamp);
+  color: var(--color-stamp);
+  background: #fff3f0;
+}
+
+.like-btn-dislike.is-stamping .like-btn-mark {
+  color: var(--color-stamp);
+}
+
+.like-btn-dislike.is-stamping .like-btn-count {
+  color: var(--color-stamp-dark);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .like-btn,
+  .like-btn:hover,
+  .like-btn.is-stamping {
+    transform: none;
+  }
+}
+
+@media (max-width: 560px) {
+  .like-dislike {
+    align-self: flex-start;
+  }
+}

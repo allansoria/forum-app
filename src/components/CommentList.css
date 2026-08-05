@@ -1,0 +1,50 @@
+.comment-empty {
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  color: var(--color-ink-soft);
+  padding: 14px 0;
+}
+
+.comment-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.comment-item {
+  padding: 14px 0;
+  border-bottom: 1px dashed var(--color-paper-shadow);
+}
+
+.comment-item:last-child {
+  border-bottom: none;
+}
+
+.comment-item-header {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--color-ink-soft);
+  margin-bottom: 6px;
+}
+
+.comment-item-author {
+  font-weight: 700;
+  color: var(--color-ink);
+}
+
+.comment-item-delete {
+  margin-left: auto;
+  padding: 3px 8px;
+  font-size: 0.7rem;
+  color: var(--color-stamp);
+}
+
+.comment-item-content {
+  margin: 0;
+  line-height: 1.55;
+  color: var(--color-ink);
+  white-space: pre-wrap;
+}

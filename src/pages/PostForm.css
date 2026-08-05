@@ -1,0 +1,31 @@
+.post-form-card {
+  background: var(--color-paper);
+  border: 2px solid var(--color-ink);
+  border-radius: 4px;
+  padding: 32px;
+  margin-top: 40px;
+  box-shadow: 5px 6px 0 rgba(0, 0, 0, 0.22);
+}
+
+.post-form-card h1 {
+  font-size: 1.6rem;
+  margin-bottom: 24px;
+}
+
+.post-form-error {
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  color: var(--color-stamp);
+  background: rgba(178, 58, 47, 0.08);
+  border: 1px solid var(--color-stamp);
+  border-radius: 3px;
+  padding: 8px 12px;
+  margin-bottom: 16px;
+}
+
+.post-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 8px;
+}

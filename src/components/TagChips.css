@@ -1,0 +1,32 @@
+.tag-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+
+/* Solid fill + white text rather than colored text on a light tint —
+   guarantees readability regardless of how light or dark a given
+   tag's color is, instead of depending on the hue itself. */
+.tag-chip {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  padding: 3px 10px;
+  border-radius: 999px;
+  border: 1.5px solid color-mix(in srgb, var(--tag-color, var(--color-ink)) 70%, black);
+  color: #fffdf8;
+  background: var(--tag-color, var(--color-ink));
+  text-decoration: none;
+  cursor: default;
+  line-height: 1.6;
+}
+
+button.tag-chip {
+  cursor: pointer;
+}
+
+button.tag-chip:hover {
+  background: color-mix(in srgb, var(--tag-color, var(--color-ink)) 85%, white);
+}

@@ -1,0 +1,58 @@
+.upvote-stamp {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  width: 76px;
+  height: 60px;
+  flex-shrink: 0;
+  border-radius: 4px;
+  border: 3px solid var(--color-ink);
+  background: #fffdf8;
+  cursor: pointer;
+  transform: rotate(-3deg);
+  transition: transform 0.15s ease, background 0.15s ease, color 0.15s ease;
+}
+
+.upvote-stamp-mark {
+  font-family: var(--font-mono);
+  font-size: 0.6rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--color-ink-soft);
+  transition: color 0.15s ease;
+}
+
+.upvote-stamp-count {
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  color: var(--color-ink);
+}
+
+.upvote-stamp:hover {
+  transform: rotate(0deg) scale(1.04);
+}
+
+.upvote-stamp.is-stamping {
+  transform: rotate(0deg) scale(0.88);
+  border-color: var(--color-stamp);
+  color: var(--color-stamp);
+  background: #fff3f0;
+}
+
+.upvote-stamp.is-stamping .upvote-stamp-mark {
+  color: var(--color-stamp);
+}
+
+.upvote-stamp.is-stamping .upvote-stamp-count {
+  color: var(--color-stamp-dark);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .upvote-stamp,
+  .upvote-stamp:hover,
+  .upvote-stamp.is-stamping {
+    transform: none;
+  }
+}

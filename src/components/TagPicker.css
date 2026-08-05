@@ -1,0 +1,28 @@
+.tag-picker {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tag-picker-chip {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 2px solid var(--tag-color, var(--color-ink));
+  background: transparent;
+  color: var(--tag-color, var(--color-ink));
+  cursor: pointer;
+  transition: background 0.12s ease, color 0.12s ease;
+}
+
+.tag-picker-chip:hover {
+  background: color-mix(in srgb, var(--tag-color, var(--color-ink)) 12%, transparent);
+}
+
+.tag-picker-chip.is-active {
+  background: var(--tag-color, var(--color-ink));
+  color: #fffdf8;
+}
